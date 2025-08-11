@@ -1,0 +1,33 @@
+# Example Terraform variables file
+# Copy this file to terraform.tfvars and customize the values
+
+# AWS Configuration
+aws_region = "us-west-2"
+environment = "production"
+project_name = "solargrid-solutions"
+
+# CloudFront Configuration
+enable_cloudfront = true
+cloudfront_price_class = "PriceClass_100"
+cloudfront_minimum_protocol_version = "TLSv1.2_2021"
+
+# Custom Domain Configuration (optional)
+# Uncomment and configure these if you have a custom domain
+# domain_name = "www.solargridsolutions.com"
+# certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/12345678-1234-1234-1234-123456789012"
+# route53_zone_id = "Z1234567890123"
+
+# S3 Configuration
+enable_versioning = true
+enable_logging = true
+force_destroy = false
+index_document = "index.html"
+error_document = "index.html"
+
+# Additional Tags
+tags = {
+  Owner = "DevOps Team"
+  CostCenter = "Marketing"
+  Backup = "Required"
+}
+
